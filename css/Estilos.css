@@ -1,0 +1,612 @@
+body{
+    font-family: 'Lucida Blackletter', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #000000;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background-color: rgb(0, 0, 0);
+    color:black;
+    padding: 20px 0;
+    text-align: center;
+}
+
+h1, h2, h3, h4 {
+    color: white; 
+}
+
+main{
+    padding: 20px 0;
+}
+
+nav a {
+    margin: 0 10px; 
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border: 1px solid white;
+    border-radius: 4px;
+    display: inline-block; 
+    font-size: 14px;
+    background-color: transparent;
+}
+
+nav a:hover {
+    background-color: rgb(181, 0, 0);
+}
+
+.bienvenida h2 {
+    text-align: left;
+    margin-bottom: 30px;
+    color: #ffffff; 
+    font-weight: normal;
+}
+
+.ultimos-albumes h3 {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.contenedor{
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+
+.lista-albumes {
+    display: flex;
+    justify-content: space-between; 
+    margin-bottom: 40px;
+}
+
+.album-item {
+    text-align: center;
+    width: 23%;
+}
+
+.portada-placeholder {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 10px; 
+    border: 3px solid white;
+}
+
+.album-item h4 {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+}
+
+.agregar-album-btn {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px; 
+    background-color: #00ba03; 
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section{
+    margin-bottom: 30px;
+}
+
+article{
+    background-color: rgb(50, 50, 50);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 5px solid black;
+    border-radius: 5px;
+
+}
+
+.centrado{
+    text-align: center;
+}
+
+form{
+    margin-top: 20px;
+    text-align: left;
+    margin-left: 350px;
+    margin-right: 350px;
+}
+
+label{
+    display: block;
+    padding: 8px;
+}
+
+input, textarea{
+    margin: 10px auto;
+    display: block;
+    width: 80%;
+    padding: 10px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+p{
+    font: bold 12px verdana, sans-serif; color: white;
+}
+
+button{
+    width: 350px;
+    font: bold 12px verdana, sans-serif; color: white;
+    background-color: #00ba03;
+}
+
+.encabezado-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado-seccion h2 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.albumes-cuadricula {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px 20px;
+}
+
+/* Estilos.css */
+
+.album-card {
+    /* Establece un valor por defecto si JS falla */
+    --dominant-color-rgb: 51, 51, 51; 
+    
+    position: relative;
+    overflow: hidden; 
+    border-radius: 12px;
+    /* Transición para que el efecto sea suave */
+    transition: transform 0.3s ease, box-shadow 0.5s ease; 
+}
+
+/* Efecto de sombra y levantamiento al pasar el ratón */
+.album-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 
+        0 8px 15px rgba(var(--dominant-color-rgb), 0.4),
+        0 30px 60px rgba(var(--dominant-color-rgb), 0.15); 
+}
+
+/* Aplicar el gradiente de fondo al área de información */
+.card-info {
+    /* Aquí usamos la variable CSS para el fondo */
+    background-image: linear-gradient(
+        180deg, 
+        rgba(var(--dominant-color-rgb), 0.1) 0%, /* Color muy transparente arriba */
+        rgba(var(--dominant-color-rgb), 0.6) 100% /* Color más fuerte abajo */
+    );
+    /* Fondo de reserva si la imagen falla */
+    background-color: #1a1a1a; 
+    padding: 15px; 
+    transition: background-image 0.5s ease, background-color 0.5s ease;
+}
+
+.card-imagen {
+    flex: 1; 
+    max-width: 150px; 
+}
+
+.portada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-imagen {
+    flex: 1; 
+    max-width: 150px; 
+}
+
+.portada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn-ver-canciones {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 8px 10px;
+    background-color: #555555;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid white;
+    transition: background-color 0.3s;
+    margin-top: auto; 
+}
+
+.btn-ver-canciones:hover {
+    background-color: #666666;
+}
+
+.info-album-canciones {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.titulo-album {
+    font-size: 48px;
+    font-family: 'Arial Narrow', Arial, sans-serif; 
+    font-style: italic; 
+    margin-bottom: 5px;
+}
+
+.artista-album {
+    font-size: 24px;
+    font-weight: normal;
+    color: #cccccc;
+    margin-bottom: 40px;
+}
+
+.titulo-seccion-canciones {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.tabla-canciones {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    font-size: 16px;
+}
+
+.tabla-canciones thead th {
+    background-color: #333333;
+    color: white;
+    padding: 15px 10px;
+    text-align: left;
+    border: 1px solid #555555;
+}
+
+.tabla-canciones thead th:nth-child(1), 
+.tabla-canciones tbody td:nth-child(1),
+.tabla-canciones thead th:nth-child(3),
+.tabla-canciones thead th:nth-child(4) {
+    text-align: center; 
+}
+
+.tabla-canciones tbody td {
+    padding: 15px 10px;
+    border: 1px solid #555555;
+    background-color: #1a1a1a;
+}
+
+.tabla-canciones .track-actual {
+    background-color: #222222 !important; 
+    font-weight: bold;
+    color: #00ba03;
+}
+
+.btn-tabla {
+    width: 100px;
+    padding: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-reproducir {
+    background-color: #00ba03;
+    color: black;
+}
+
+.btn-descargar {
+    background-color: #007bff;
+    color: white;
+}
+
+.reproductor-en-curso {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.info-track-actual {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.titulo-track {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.artista-track {
+    font-size: 20px;
+    font-weight: normal;
+    color: #cccccc;
+    margin-top: 5px;
+}
+
+.controles-progreso {
+    width: 80%;
+    max-width: 500px;
+    margin: 0 auto 50px;
+}
+
+.tiempos {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 10px;
+}
+
+#barra-progreso {
+    width: 100%;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    background: #555555;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#barra-progreso::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.botones-control {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.btn-reproducir.playing {
+    background-color: #008000;
+    border: 2px solid white;
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.2s;
+}
+
+.control-btn:hover {
+    color: #00ba03;
+}
+
+.boton-principal {
+    font-size: 40px; 
+    width: 70px;
+    height: 70px;
+    border: 3px solid white;
+    border-radius: 50%;
+    line-height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+/* --- EXTENSIÓN PARA LA PANTALLA DE PERFIL --- */
+
+/* Estilo general del contenedor del perfil para centrar y dar espacio */
+.perfil-container {
+    padding-top: 50px; /* Espacio superior */
+}
+
+/* Estilos para el ícono de perfil (el círculo grande) */
+.icono-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Lo hace circular */
+    background-color: #333333; /* Un gris oscuro para el fondo del ícono */
+    color: white;
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px; /* Centra y añade margen inferior */
+    border: 3px solid white; /* Borde blanco alrededor, coherente con tu estilo de botón de nav */
+}
+
+/* Estilo para el nombre de usuario (Nombre del Usuario) */
+.nombre-usuario {
+    font-size: 24px;
+    font-style: italic; /* Aplica el estilo cursivo que tenías en otros títulos */
+    margin-bottom: 5px;
+    color: white; /* Asegura el color blanco */
+}
+
+/* Estilo para el correo electrónico */
+.correo-perfil {
+    font-size: 16px;
+    color: #cccccc; /* Un gris más claro para que resalte menos que el nombre */
+    margin-bottom: 25px;
+}
+
+/* Estilos para el botón "Editar perfil" */
+.btn-editar-perfil {
+    /* Reutiliza estilos de tus nav a y button */
+    padding: 8px 20px;
+    margin: 15px auto 40px; /* Centra y añade margen */
+    border: 1px solid white;
+    border-radius: 4px;
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-editar-perfil:hover {
+    background-color: rgb(181, 0, 0); /* Reutiliza el color de hover de tu nav */
+}
+
+/* Estilos para la sección de Álbumes */
+.seccion-albumes h3 {
+    text-align: center; /* Centra el título "Álbumes" */
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Estilos para la lista de títulos de álbumes */
+.lista-titulos-albumes {
+    list-style: none; /* Remueve los puntos de la lista */
+    padding: 0;
+    margin: 0;
+}
+
+.lista-titulos-albumes li {
+    font-size: 18px;
+    padding: 10px 0;
+    border-bottom: 1px solid #222222; /* Separador sutil */
+    text-align: center; /* Centra el texto */
+    transition: color 0.2s;
+}
+
+.lista-titulos-albumes li:last-child {
+    border-bottom: none; /* Remueve el borde del último elemento */
+}
+
+.lista-titulos-albumes li:hover {
+    color: #00ba03; /* Color de acento de tu botón de agregar-album */
+    cursor: pointer;
+}
+
+/* --- EXTENSIÓN PARA EL MODAL DE CERRAR SESIÓN --- */
+
+/* Contenedor principal del modal (fácil de centrar) */
+.modal-overlay {
+    /* Ocupa toda la pantalla, ideal para un modal */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo semi-transparente oscuro */
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    z-index: 1000; /* Asegura que esté por encima de otros elementos */
+}
+
+/* El cuadro blanco del modal */
+.modal-cierre-sesion {
+    background-color: black; /* Fondo negro como el body */
+    color: white;
+    padding: 30px;
+    border: 2px solid white; /* Borde blanco para el efecto de la imagen */
+    border-radius: 8px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2); /* Sombra suave blanca */
+    text-align: center;
+}
+
+/* Título principal del modal */
+.modal-cierre-sesion h3 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    /* Reutiliza el estilo de fuente de tu body si es posible, o mantenlo simple */
+    font-family: 'Lucida Blackletter', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Párrafo de confirmación */
+.modal-cierre-sesion p {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 30px;
+    /* Sobrescribe tu estilo 'p' para el modal */
+    font-weight: normal; 
+}
+
+/* Contenedor de los botones */
+.modal-botones {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px; /* Espacio entre los botones */
+}
+
+/* Estilo base para ambos botones */
+.modal-botones button {
+    width: 100%; /* Ocupan el mismo ancho dentro del contenedor */
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    /* Deshabilita los estilos del selector 'button' anterior */
+    background-color: transparent; 
+    color: initial;
+}
+
+/* Botón "Cancelar" (Estilo secundario) */
+.btn-cancelar {
+    background-color: white; /* Blanco como en la imagen */
+    color: black;
+    border: 1px solid white;
+    transition: background-color 0.3s;
+}
+
+.btn-cancelar:hover {
+    background-color: #cccccc;
+}
+
+/* Botón "Cerrar sesión" (Estilo primario/peligro) */
+.btn-cerrar-sesion {
+    /* Color de botón de acción oscuro (azul o similar) */
+    background-color: #007bff; 
+    color: white;
+    border: 1px solid #007bff;
+    /* Borde azul más oscuro para el efecto de la imagen */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
+    transition: background-color 0.3s;
+}
+
+.btn-cerrar-sesion:hover {
+    background-color: #0056b3;
+}
